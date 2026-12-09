@@ -19,7 +19,7 @@ The portal replaces the file every day and keeps no old versions. The Zenodo rec
 
 ## Getting the file
 
-The D2 notebook downloads it from Zenodo when it is missing, then checks the SHA-256 and stops if it differs.
+The Deliverable 2 notebook and the final project notebook download it from Zenodo when it is missing, then checks the SHA-256 and stops if it differs.
 
 To do it by hand, save the file of the Zenodo record at the local path above and check it:
 
@@ -31,7 +31,7 @@ On Windows, use `Get-FileHash <file>` in PowerShell.
 
 ## Processed file
 
-`data/processed/trees_encoded.csv` is the output of the Deliverable 2 notebook (the `to_csv` line of section 3): cleaned and encoded, not scaled. Later deliverables read it instead of cleaning the raw file again.
+`data/processed/trees_encoded.csv` is the output of the Deliverable 2 notebook (the `to_csv` line of section 3): cleaned and encoded, not scaled. Deliverables 3 to 6 read it instead of cleaning the raw file again. The final project notebook does not use it: it starts from the raw file, with the fixes described in the report.
 
 | | |
 |---|---|
